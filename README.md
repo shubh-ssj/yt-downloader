@@ -8,7 +8,7 @@ A clean, fast YouTube downloader with a dark neon GUI built on top of [yt-dlp](h
 
 ## Features
 
-- Download videos up to 1080p
+- Download videos up to 4k resolution
 - Download audio as MP3 with embedded thumbnail
 - Download native audio in original format (no re-encoding)
 - Download entire playlists (video or MP3) — private/unavailable videos are skipped automatically
