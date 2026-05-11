@@ -1,3 +1,5 @@
+ <img src="https://raw.githubusercontent.com/shubh-ssj/yt-downloader/main/assets/banner.png" width="100%" alt="Banner"/>
+
 # YT Downloader
 
 A clean, fast YouTube downloader with a dark neon GUI built on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp) and PyQt6.
